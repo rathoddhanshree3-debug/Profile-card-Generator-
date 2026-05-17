@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Profile Generator</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/7a4b62b0a4.js"
+    crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+<div class="particles"></div>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">
+        NeoProfile
+    </div>
+
+    <button id="themeToggle">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+</nav>
+
+<!-- MAIN -->
+
+<div class="container">
+
+    <!-- FORM -->
+
+    <div class="glass form-section">
+
+        <h1>Create Profile</h1>
+
+        <p>
+            Build your premium digital identity.
+        </p>
+
+        <form method="POST">
+
+            <input type="text"
+            name="name"
+            placeholder="Full Name"
+            id="nameInput"
+            required>
+
+            <input type="text"
+            name="profession"
+            placeholder="Profession"
+            id="professionInput"
+            required>
+
+            <textarea
+            name="bio"
+            placeholder="Your Bio"
+            id="bioInput"
+            required></textarea>
+
+            <input type="text"
+            name="image"
+            placeholder="Profile Image URL"
+            id="imageInput"
+            required>
+
+            <input type="text"
+            name="github"
+            placeholder="GitHub Link">
+
+            <input type="text"
+            name="linkedin"
+            placeholder="LinkedIn Link">
+
+            <input type="text"
+            name="instagram"
+            placeholder="Instagram Link">
+
+            <input type="text"
+            name="location"
+            placeholder="Location">
+
+            <button type="submit">
+                Generate Profile
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- CARD -->
+
+    <div class="preview-section">
+
+        <div class="profile-card glass">
+
+            <div class="top"></div>
+
+            <img
+            src="https://i.pravatar.cc/300"
+            id="previewImage">
+
+            <h2 id="previewName">
+                Your Name
+            </h2>
+
+            <h4 id="previewProfession">
+                Your Profession
+            </h4>
+
+            <p id="previewBio">
+                Your bio will appear here...
+            </p>
+
+            <div class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                <span id="previewLocation">
+                    India
+                </span>
+            </div>
+
+            <div class="socials">
+
+                <a href="#">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+            </div>
+
+            <div class="stats">
+
+                <div>
+                    <h3 class="counter" data-target="150">
+                        0
+                    </h3>
+                    <span>Projects</span>
+                </div>
+
+                <div>
+                    <h3 class="counter" data-target="5000">
+                        0
+                    </h3>
+                    <span>Followers</span>
+                </div>
+
+                <div>
+                    <h3 class="counter" data-target="99">
+                        0
+                    </h3>
+                    <span>Rating</span>
+                </div>
+
+            </div>
+
+            <button class="download-btn">
+                Download Card
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
